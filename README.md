@@ -3,8 +3,8 @@
 충남대 리빙랩 팀이 만드는 시제품 앱입니다. 대전에서 결제하기 전에 온통대전, 온누리상품권, 내 카드 중 무엇이 이득인지 알려 줍니다.
 대전시, 카드사, 은행의 공식 앱이 아닙니다.
 
-- 지금 버전: 7번째 버전, 2026-12-27 (글씨와 단추를 키우고 말을 쉽게 바꿨어요.)
-- 내려받기: [geulgeobwayu-7.apk](https://raw.githubusercontent.com/dbwogkr/geulgeobwayu-app/main/geulgeobwayu-7.apk) (안드로이드 8 이상)
+- 지금 버전: 8번째 버전, 2026-12-27 (글씨를 크게 쓰는 폰에서도 단추가 한눈에 보여요.)
+- 내려받기: [geulgeobwayu-8.apk](https://raw.githubusercontent.com/dbwogkr/geulgeobwayu-app/main/geulgeobwayu-8.apk) (안드로이드 8 이상)
 
 이미 설치했다면 앱의 '업데이트' 버튼을 누르면 됩니다.
 온통대전 카드 그림은 대전광역시 보도자료에서 가져왔으며 공공누리 제1유형으로 이용합니다.
